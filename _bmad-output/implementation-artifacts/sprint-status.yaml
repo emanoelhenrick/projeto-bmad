@@ -1,0 +1,223 @@
+# Sprint Status Tracking — agenda-clean
+# Generated: 2026-05-27
+# Last Updated: 2026-05-27
+# Project: agenda-clean
+# Project Key: NOKEY
+# Tracking System: file-system
+# Story Location: {project-root}/_bmad-output/implementation-artifacts
+# User: Emanoel
+
+# STATUS DEFINITIONS
+# ==================
+# Epic Status:
+#   - backlog: Epic not yet started
+#   - in-progress: Epic actively being worked on
+#   - done: All stories in epic completed
+#
+# Story Status:
+#   - backlog: Story only exists in epic file
+#   - ready-for-dev: Story file created in stories folder
+#   - in-progress: Developer actively working on implementation
+#   - review: Ready for code review
+#   - done: Story completed
+#
+# Retrospective Status:
+#   - optional: Can be completed but not required
+#   - done: Retrospective has been completed
+#
+# WORKFLOW NOTES
+# ==============
+# - Epic transitions to 'in-progress' automatically when first story is created
+# - Stories can be worked in parallel if team capacity allows
+# - SM typically creates next story after previous one is 'done' to incorporate learnings
+# - Dev moves story to 'review', then runs code-review (fresh context recommended)
+
+generated: 2026-05-27
+last_updated: 2026-05-27
+project: agenda-clean
+project_key: NOKEY
+tracking_system: file-system
+story_location: _bmad-output/implementation-artifacts
+communication_language: Portugues Brazil
+
+# SPRINT PLAN — Sequência de Implementação
+# ==========================================
+
+development_status:
+
+  # EPIC 1: Authentication & User Management
+  # ==========================================
+  epic-1: in-progress
+  
+  # Story 1.1: Google OAuth Login Implementation
+  1-1-google-oauth-login: ready-for-dev
+  
+  # Story 1.2: Automatic User Profile Creation
+  1-2-auto-profile-creation: backlog
+  
+  # Story 1.3: Role-Based Navigation After Login
+  1-3-role-based-navigation: backlog
+  
+  # Story 1.4: Session Persistence with JWT
+  1-4-session-persistence: backlog
+  
+  # Story 1.5: Logout & Session Destruction
+  1-5-logout: backlog
+  
+  # Retrospective for Epic 1
+  epic-1-retrospective: optional
+
+
+  # EPIC 2: Client Booking System
+  # ==============================
+  epic-2: backlog
+  
+  # Story 2.1: Booking Form Component with Validation
+  2-1-booking-form: backlog
+  
+  # Story 2.2: Real-Time Availability Validation
+  2-2-availability-validation: backlog
+  
+  # Story 2.3: Conflict Prevention with Alternative Suggestions
+  2-3-conflict-alternatives: backlog
+  
+  # Story 2.4: Booking Confirmation with Success Card
+  2-4-confirmation-card: backlog
+  
+  # Story 2.5: View Client's Booking List and Details
+  2-5-booking-list: backlog
+  
+  # Retrospective for Epic 2
+  epic-2-retrospective: optional
+
+
+  # EPIC 3: Admin Dashboard & Management
+  # ====================================
+  epic-3: backlog
+  
+  # Story 3.1: Admin Dashboard with All Bookings
+  3-1-admin-dashboard: backlog
+  
+  # Story 3.2: Status Update with One-Click Interface
+  3-2-status-update: backlog
+  
+  # Story 3.3: Status Color Coding & Visual Feedback
+  3-3-status-colors: backlog
+  
+  # Story 3.4: Date Filter for Agenda Management
+  3-4-date-filter: backlog
+  
+  # Retrospective for Epic 3
+  epic-3-retrospective: optional
+
+
+  # EPIC 4: Conflict Prevention & Data Integrity
+  # ============================================
+  epic-4: backlog
+  
+  # Story 4.1: Backend Booking Validation (Conflict Detection)
+  4-1-backend-validation: backlog
+  
+  # Story 4.2: Database-Level Unique Constraint
+  4-2-database-constraint: backlog
+  
+  # Story 4.3: Atomic Transaction for Booking Creation
+  4-3-atomic-transaction: backlog
+  
+  # Story 4.4: Data Persistence with Timestamps
+  4-4-data-persistence: backlog
+  
+  # Retrospective for Epic 4
+  epic-4-retrospective: optional
+
+
+  # EPIC 5: Security & Session Management
+  # =====================================
+  epic-5: backlog
+  
+  # Story 5.1: HTTPS and Transport Security
+  5-1-https-security: backlog
+  
+  # Story 5.2: JWT Token Management and Validation
+  5-2-jwt-management: backlog
+  
+  # Story 5.3: Role-Based Access Control (RBAC)
+  5-3-rbac: backlog
+  
+  # Story 5.4: CORS and CSRF Protection
+  5-4-cors-csrf: backlog
+  
+  # Story 5.5: Rate Limiting Implementation
+  5-5-rate-limiting: backlog
+  
+  # Retrospective for Epic 5
+  epic-5-retrospective: optional
+
+
+  # EPIC 6: Performance, Monitoring & Deployment
+  # ============================================
+  epic-6: backlog
+  
+  # Story 6.1: Performance Optimization with Vite
+  6-1-performance-optimization: backlog
+  
+  # Story 6.2: Accessibility Audit and Compliance
+  6-2-accessibility: backlog
+  
+  # Story 6.3: Monitoring and Error Tracking Setup
+  6-3-monitoring: backlog
+  
+  # Story 6.4: Deployment Pipeline and CI/CD
+  6-4-deployment: backlog
+  
+  # Retrospective for Epic 6
+  epic-6-retrospective: optional
+
+
+# SPRINT STATISTICS
+# =================
+total_epics: 6
+total_stories: 26
+total_retrospectives: 6
+total_work_items: 38
+
+epics_backlog: 5
+epics_in_progress: 1
+epics_done: 0
+
+stories_backlog: 25
+stories_ready_for_dev: 1
+stories_in_progress: 0
+stories_review: 0
+stories_done: 0
+
+retrospectives_optional: 6
+retrospectives_done: 0
+
+# RECOMMENDED SPRINT SEQUENCE
+# ===========================
+sprint_1:
+  focus: "Foundation & Authentication"
+  epics:
+    - epic-1
+  target_completion: "1 semana"
+  deliverable: "Usuários podem fazer login com Google, auto-criação de perfil funciona"
+
+sprint_2:
+  focus: "Client Booking & Admin Dashboard (Parallelizable)"
+  epics:
+    - epic-2
+    - epic-3
+  target_completion: "2-3 semanas"
+  deliverable: "Clientes podem agendar, admin vê todos agendamentos"
+
+sprint_3:
+  focus: "Integrity, Security, Performance"
+  epics:
+    - epic-4
+    - epic-5
+    - epic-6
+  target_completion: "2 semanas"
+  deliverable: "Zero conflicts, segurança completa, deploy pronto"
+
+total_estimated_timeline: "4-6 semanas"
